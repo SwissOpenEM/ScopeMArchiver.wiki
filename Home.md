@@ -20,5 +20,7 @@ In due time, a staging deployment shall be created that provides a more stable r
 In due time, a production deployment shall be created.
 
 ### Epics
+
 [https://github.com/SwissOpenEM/ScopeMArchiver/issues/11](https://github.com/SwissOpenEM/ScopeMArchiver/issues/11)
+
 [https://github.com/SwissOpenEM/ScopeMArchiver/issues/6](https://github.com/SwissOpenEM/ScopeMArchiver/issues/6)
