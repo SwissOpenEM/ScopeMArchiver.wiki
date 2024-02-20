@@ -25,11 +25,6 @@ In due time, a staging deployment shall be created that provides a more stable r
 ### Production
 In due time, a production deployment shall be created.
 
-# Features
-
-| Label  | Description |
-| ------ | ------ |
-|   ReliableUpload     |  As a ScopeM user, I want to upload the acquired image stack through a web UI to an intermediate storage in order for the data to be archived. This should happen in a reliable fashion such that interruptions, pausing and resuming, and retrying are handled. The uploaded data should be verified. After completion, I want to be notified via email (?)|
-|   Archiving/Retrieval    |  As a SciCat user, I want to archive ScopeM data on the ETH LTS and retrieve archived data from the ETH LTS through SciCat. I want this to be a transparent experience independent of the concrete LTS backend. |
-| SciCatIntegration | As a ScopeM user, I want my uploaded data to be registered in SciCat in order to have it available through that interface. I want to be able to add and edit the required and necessary metadata. |
-| Authentication | As a ScopeM user, I want to upload, archive and retrieve my data by authenticate myself using my ETH domain credentials. |
+### Epics
+[https://github.com/SwissOpenEM/ScopeMArchiver/issues/11](https://github.com/SwissOpenEM/ScopeMArchiver/issues/11)
+[https://github.com/SwissOpenEM/ScopeMArchiver/issues/6](https://github.com/SwissOpenEM/ScopeMArchiver/issues/6)
